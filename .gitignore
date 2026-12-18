@@ -1,0 +1,8 @@
+/crm
+/main
+*.dSYM/
+*.dSYM.zip
+*.o
+crm_data.txt
+.vscode/
+.DS_Store
